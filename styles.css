@@ -791,9 +791,12 @@ nav {
     overflow: hidden;
 }
 
+/* Tall enough to show the whole Google Form, down to its submit button.
+   Re-check these heights (also in the media queries) when questions change. */
 .form-container iframe {
+    display: block;
     width: 100%;
-    min-height: 800px;
+    height: 2100px;
     border: none;
 }
 
@@ -1042,7 +1045,7 @@ html.js .reveal.is-visible {
     }
 
     .form-container iframe {
-        min-height: 600px;
+        height: 2400px;
     }
 
     .privacy-section h2 {
@@ -1124,5 +1127,17 @@ html.js .reveal.is-visible {
 
     .trust-mini {
         font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-container iframe {
+        height: 2800px;
+    }
+}
+
+@media (max-width: 360px) {
+    .form-container iframe {
+        height: 3050px;
     }
 }
