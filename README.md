@@ -15,6 +15,9 @@ A static corporate website showcasing engineering services including:
 ```
 ├── index.html            # Japanese homepage
 ├── index_en.html         # English homepage
+├── business-app.html     # Service page: business app improvement (Japanese)
+├── device-integration.html # Service page: device integration (Japanese)
+├── cti-crm.html          # Service page: CTI/CRM integration (Japanese)
 ├── contact.html          # Japanese contact page
 ├── contact_en.html       # English contact page
 ├── privacy.html          # Japanese privacy policy
