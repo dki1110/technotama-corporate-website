@@ -22,7 +22,7 @@ A static corporate website showcasing engineering services including:
 ├── contact_en.html       # English contact page
 ├── privacy.html          # Japanese privacy policy
 ├── privacy_en.html       # English privacy policy
-├── miseru360/            # Miseru 360 app pages (privacy policy, JA/EN; keep these URLs stable)
+├── miseru360/            # Miseru 360 app pages (privacy policy and terms, JA/EN; keep these URLs stable)
 ├── 404.html              # Custom 404 page (used automatically by GitHub Pages)
 ├── styles.css            # Shared stylesheet (design tokens in :root)
 ├── script.js             # Mobile nav toggle + scroll reveal animation
