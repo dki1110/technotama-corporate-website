@@ -825,6 +825,8 @@ nav {
 }
 
 .privacy-page h1 {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
     font-size: clamp(1.75rem, 3.5vw, 2.25rem);
     margin-bottom: 3rem;
     text-align: center;
@@ -847,6 +849,10 @@ nav {
 .privacy-section h2 {
     font-size: 1.25rem;
     margin-bottom: 1rem;
+}
+
+.privacy-section ul + p {
+    margin-top: 1rem;
 }
 
 .privacy-section p {
