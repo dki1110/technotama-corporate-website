@@ -51,7 +51,24 @@
                 <p class="page-description">プロジェクトのご相談はお気軽にお問い合わせください。</p>
 
                 <div class="form-container">
-                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScyeDJY9slotdPx3OoeTCw8wGR4bciGGFnXwx1s4bRwi4aPug/viewform?embedded=true" title="お問い合わせフォーム" width="100%" height="2100" loading="lazy">読み込んでいます…</iframe>
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScyeDJY9slotdPx3OoeTCw8wGR4bciGGFnXwx1s4bRwi4aPug/viewform?embedded=true" title="お問い合わせフォーム" width="100%" height="2300" loading="lazy">読み込んでいます…</iframe>
+                    <script>
+                        // Pre-fill the form for visitors from Miseru 360 (?ref=miseru360-...).
+                        // Inline, right after the iframe, so the form is not loaded twice.
+                        (() => {
+                            const ref = new URLSearchParams(location.search).get('ref') ?? '';
+                            if (!/^miseru360(-[a-z-]+)?$/.test(ref)) return;
+                            const frame = document.querySelector('.form-container iframe');
+                            const url = new URL(frame.src);
+                            url.searchParams.set('usp', 'pp_url');
+                            // Must match the option text in the Google Form exactly
+                            url.searchParams.set('entry.540394940', 'ミセル360（アプリ・視聴ページ・資料） / Miseru 360');
+                            url.searchParams.set('entry.809874915', ref);
+                            frame.src = url.toString();
+                            // Keep ref when the visitor switches language
+                            document.querySelector('.lang-switcher').search = '?ref=' + ref;
+                        })();
+                    </script>
                 </div>
 
                 <div class="contact-note">
